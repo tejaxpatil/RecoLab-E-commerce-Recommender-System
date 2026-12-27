@@ -1,4 +1,5 @@
-# E-Commerce Personalized Product Recommendation System
+# RecoLab — E-commerce Recommender System
+**E-Commerce Personalised Product Recommendation System**
 
 An experimental e-commerce recommendation system that compares **Popularity-Based Recommendation**, **Item-Based Collaborative Filtering using Cosine Similarity**, and **Adjusted Cosine Similarity** on the Amazon Reviews'23 Video Games dataset.
 
